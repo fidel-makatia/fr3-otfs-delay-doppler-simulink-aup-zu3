@@ -1,0 +1,12 @@
+vlib work
+vlog  Cyclic_Shift_Prep.v
+vlog  Psi1_Im.v
+vlog  Psi1_Re.v
+vlog  L1_Init_SoftBox_16DSP.v
+vlog  L2_CyclicDoppler_96DSP.v
+vlog  Psi2_Im.v
+vlog  Psi2_Re.v
+vlog  L2_MomResUpd_32DSP.v
+vlog  SFFT_8PT_Unitary.v
+vlog  Zak_3Tap_Rake_96DSP.v
+vlog  OTFS_ZAK_240DSP_DUT.v

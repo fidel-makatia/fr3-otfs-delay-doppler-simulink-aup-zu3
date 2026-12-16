@@ -1,0 +1,83 @@
+{
+  "domain_label": "SIMULATED_EM_SIONNA_CUDA_AD_RAY_TRACING",
+  "ray_tracer": "NVIDIA Sionna RT 2.2.1 (Mitsuba 3 `cuda_ad_mono_polarized` on RTX 4070 Laptop GPU)",
+  "carrier_freq_ghz": 10.5,
+  "subcarrier_spacing_khz": 60.0,
+  "v2x_legacy_ofdm_scs_khz": [
+    15.0,
+    30.0
+  ],
+  "otfs_grid": {
+    "M_delay_bins": 512,
+    "N_doppler_bins": 8,
+    "L_cp_samples": 16,
+    "symbols_per_frame": 4096
+  },
+  "modulation": "Gray-coded 16-QAM (16,384 bits/frame)",
+  "occupied_bandwidth_mhz": 30.72,
+  "radio_frame_duration_us": 137.5,
+  "primary_mobility_kmh": 250.0,
+  "max_doppler_250kmh_hz": 2432.24,
+  "norm_doppler_250kmh_pct_of_15khz": 16.21,
+  "norm_doppler_250kmh_pct_of_60khz": 4.05,
+  "num_coupled_urban_rays": 7,
+  "cuda_ad_init_orient_deg": [
+    -131.78,
+    10.31,
+    -25.78
+  ],
+  "cuda_ad_opt_orient_deg": [
+    -100.67,
+    18.49,
+    2.24
+  ],
+  "cuda_ad_utility_start": 9.6059,
+  "cuda_ad_utility_final": 10.4423,
+  "unfolded_cal_mse_init_db": -16.75,
+  "unfolded_cal_mse_final_db": -20.2,
+  "learned_q13_params": {
+    "alpha1": 8831,
+    "alpha2": 14000,
+    "beta2": -4096,
+    "tau1": 5500,
+    "tau2": 7385
+  },
+  "snr_22db_250kmh_benchmark": {
+    "snr_db": 22.0,
+    "ber_ofdm15_1tap": 0.040131,
+    "ber_ofdm30_1tap": 0.011307,
+    "ber_ofdm15_ici5": 0.012711,
+    "ber_otfs_mf": 0.054672,
+    "ber_otfs_uncal": 0.000153,
+    "ber_otfs_du_fpga_q13": 1.5e-05,
+    "ber_otfs_fp64_lmmse": 0.0,
+    "evm_ofdm15_1tap_pct": 28.19,
+    "evm_ofdm15_ici5_pct": 17.32,
+    "evm_otfs_mf_pct": 30.32,
+    "evm_otfs_uncal_pct": 12.63,
+    "evm_otfs_du_fpga_pct": 8.27,
+    "evm_otfs_fp64_lmmse_pct": 7.8
+  },
+  "speed_250kmh_benchmark": {
+    "speed_kmh": 250.0,
+    "max_doppler_hz": 2432.24,
+    "norm_doppler_15khz_pct": 16.21,
+    "norm_doppler_60khz_pct": 4.05,
+    "ber_ofdm15_1tap": 0.040512,
+    "ber_ofdm30_1tap": 0.011673,
+    "ber_ofdm15_ici5": 0.013443,
+    "ber_otfs_mf": 0.056046,
+    "ber_otfs_uncal": 0.000214,
+    "ber_otfs_du_fpga_q13": 3.1e-05,
+    "ber_otfs_fp64_lmmse": 0.0,
+    "evm_ofdm15_1tap_pct": 28.25,
+    "evm_otfs_du_fpga_pct": 8.22
+  },
+  "distinct_hardware_frames_exported": 100,
+  "primary_frame0_golden_crc32": "0x79943F3F",
+  "imperfect_csi_minus20db_ber_250kmh": 0.000122,
+  "dma_tx_beats_128b": 1036,
+  "dma_rx_beats_128b": 1024,
+  "total_int16_outputs_per_frame": 8192,
+  "elapsed_sec": 450.4
+}

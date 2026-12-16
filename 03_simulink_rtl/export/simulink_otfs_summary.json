@@ -1,0 +1,12 @@
+{
+  "simulink_model": "otfs_zak_sfft_240dsp.slx",
+  "top_rtl_module": "OTFS_ZAK_240DSP_DUT",
+  "generated_verilog_files": 11,
+  "pipeline_latency_cycles": 15,
+  "initiation_interval_clocks": 1,
+  "otfs_symbols_per_clock": 8,
+  "total_otfs_symbols_verified": 4096,
+  "total_int16_words_verified": 8192,
+  "bit_exact_mismatches_vs_python": 0,
+  "max_abs_lsb_diff": 0
+}

@@ -1,0 +1,11 @@
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/Cyclic_Shift_Prep --> Cyclic_Shift_Prep
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L1_Init_SoftBox_16DSP/Psi1_Im --> Psi1_Im
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L1_Init_SoftBox_16DSP/Psi1_Re --> Psi1_Re
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L1_Init_SoftBox_16DSP --> L1_Init_SoftBox_16DSP
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L2_CyclicDoppler_96DSP --> L2_CyclicDoppler_96DSP
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L2_MomResUpd_32DSP/Psi2_Im --> Psi2_Im
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L2_MomResUpd_32DSP/Psi2_Re --> Psi2_Re
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/L2_MomResUpd_32DSP --> L2_MomResUpd_32DSP
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/SFFT_8PT_Unitary --> SFFT_8PT_Unitary
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT/Zak_3Tap_Rake_96DSP --> Zak_3Tap_Rake_96DSP
+otfs_zak_sfft_240dsp/OTFS_ZAK_240DSP_DUT --> OTFS_ZAK_240DSP_DUT
