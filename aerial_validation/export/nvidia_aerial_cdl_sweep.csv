@@ -1,0 +1,6 @@
+snr_db,metric,baseline_value,proposed_fpga_value
+10.0,EVM_pct @ 250 km/h (lower better),46.6389,21.8771
+14.0,EVM_pct @ 250 km/h (lower better),37.341,13.9135
+18.0,EVM_pct @ 250 km/h (lower better),29.322,8.2114
+22.0,EVM_pct @ 250 km/h (lower better),24.4705,4.4369
+26.0,EVM_pct @ 250 km/h (lower better),21.4307,3.3188
